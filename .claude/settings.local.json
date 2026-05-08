@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem \"C:\\\\Users\\\\DESKTOP\\\\Pictures\\\\Screenshots\")",
+      "Bash(Sort-Object LastWriteTime -Descending)",
+      "Bash(Select-Object -First 5)",
+      "Bash(Format-Table Name, LastWriteTime)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\DESKTOP\\\\Downloads\\\\cupix_dashboard\" -Recurse | Where-Object { !$_.PSIsContainer } | Select-Object FullName | Format-Table -AutoSize)",
+      "Bash(npm install *)",
+      "Bash(node *)"
+    ]
+  }
+}
