@@ -89,7 +89,7 @@ export default function App() {
         {/* ---- Topbar ---- */}
         <header className="topbar">
           <div className="brand">
-            <img className="brand-logo" src="/cupix-logo.png" alt="CUPIX" />
+            <img className="brand-logo" src={`${import.meta.env.BASE_URL}cupix-logo.png`} alt="CUPIX" />
             <span className="brand-divider" />
             <span className="product-name">
               로그 <span className="accent">대시보드</span>
